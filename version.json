@@ -1,4 +1,8 @@
 {
-  "version": "",
-  "nota": "aun sin publicar"
+    "version":  "0.2.2",
+    "sha256":  "2b041c2aa68dc1ac0e78a60b1f324d471c478df962084f4cdfbfc989e0e19681",
+    "bytes":  2625536,
+    "fecha":  "2026-12-05T18:27:36-06:00",
+    "commit_fuente":  "1af021d",
+    "url":  "https://raw.githubusercontent.com/ReneMtzOl/smartswitches-firmware/main/coordinator_s3.bin"
 }
